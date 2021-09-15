@@ -174,11 +174,11 @@ object EssifAPI {
                 }
             }
         }.exception(IllegalArgumentException::class.java) { e, ctx ->
-            log.error(e.stackTraceToString())
+            log.error { e.stackTraceToString() }
             ctx.json(ErrorResponse(e.message ?: " Illegal argument exception", 400))
             ctx.status(400)
         }.exception(Exception::class.java) { e, ctx ->
-            log.error(e.stackTraceToString())
+            log.error { e.stackTraceToString() }
             ctx.json(ErrorResponse(e.message ?: " Unknown application error", 500))
             ctx.status(500)
         }.start(bindAddress, port)
