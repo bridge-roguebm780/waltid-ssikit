@@ -10,7 +10,7 @@ class DidEbsi(
     authentication: List<String>? = null,
     assertionMethod: List<String>? = null,
     capabilityDelegation: List<String>? = null,
-    capabilityInvocation: List<String>? = null,
+    capabilityInvocation: List<VerificationMethod>? = null,
     keyAgreement: List<String>? = null,
     serviceEndpoint: List<ServiceEndpoint>? = null,
     @Json(serializeNull = false) var proof: Proof? = null
@@ -31,7 +31,7 @@ class DidEbsi(
                 authentication: List<String>? = null,
                 assertionMethod: List<String>? = null,
                 capabilityDelegation: List<String>? = null,
-                capabilityInvocation: List<String>? = null,
+                capabilityInvocation: List<VerificationMethod>? = null,
                 keyAgreement: List<String>? = null,
                 serviceEndpoint: List<ServiceEndpoint>? = null,
                 proof: Proof? = null) : this(listOf(context), id, verificationMethod, authentication, assertionMethod, capabilityDelegation, capabilityInvocation, keyAgreement, serviceEndpoint, proof)
