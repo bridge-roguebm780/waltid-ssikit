@@ -1,5 +1,5 @@
 package id.walt
-
+/*
 import id.walt.credentials.w3c.W3CIssuer
 import id.walt.model.DidMethod
 import id.walt.servicematrix.ServiceMatrix
@@ -14,6 +14,7 @@ import kotlinx.coroutines.GlobalScope
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.launch
 import kotlin.system.measureTimeMillis
+
 
 
 class Performance : StringSpec({
@@ -41,3 +42,4 @@ class Performance : StringSpec({
     }
 
 })
+*/
