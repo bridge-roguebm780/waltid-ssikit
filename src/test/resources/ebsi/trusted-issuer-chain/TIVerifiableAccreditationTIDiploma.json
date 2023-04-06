@@ -8,7 +8,7 @@
         "AccreditedVerifiableAttestation",
         "VerifiableAccreditationTIDiploma"
     ],
-    "issuer": "did:ebsi:zi18Mc3ttHvdTUi9HHYbmUa",
+    "issuer": "did:ebsi:zyRRqha2AhYxVsXjseHybme",
     "termsOfUse": [
         {
             "type": "VerifiableAccreditation",
@@ -20,7 +20,7 @@
     "expirationDate": "2024-01-01T00:00:00Z",
     "issued": "2022-01-01T00:00:00Z",
     "credentialSubject": {
-        "id": "did:ebsi:zhCeHRkNhxy7pUVHy3dtTh4",
+        "id": "did:ebsi:zkRop63wCiVgHxn5yBb5AXf",
         "authorisationClaims": [
             {
                 "authorisedSchemaId": "https://raw.githubusercontent.com/walt-id/waltid-ssikit-vclib/master/src/test/resources/schemas/VerifiableDiploma.json",
@@ -48,7 +48,7 @@
     },
     "credentialStatus": {
         "id": "https://essif.europa.eu/status/45",
-        "type": "CredentialsStatusList2020"
+        "type": "CredentialStatusList2020"
     },
     "credentialSchema": {
         "id": "https://essif.europa.eu/tsr-123/verifiable-accreditation-ti-diploma.json",
